@@ -1,0 +1,27 @@
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    position: relative;
+    transition: 0.5s;
+    overflow: hidden;
+ 
+    
+}
+.box::after{
+    content: '';
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    top: 100px;
+    left: 100px;
+
+    
+
+}
+.box:hover::after{
+    background-color: aqua;
+    top: 0;
+    left: 0;
+}
